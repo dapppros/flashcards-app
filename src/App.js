@@ -5,8 +5,23 @@ import './App.css';
 // Set up the worker source for pdf.js
 pdfjsLib.GlobalWorkerOptions.workerSrc = `/pdf.worker.min.mjs`;
 
+const sampleCards = [
+  {
+    front: 'What is anatomy?',
+    back: 'The scientific study of the body’s structures.',
+  },
+  {
+    front: 'What is physiology?',
+    back: 'The scientific study of how body structures function together.',
+  },
+  {
+    front: 'What is homeostasis?',
+    back: 'The maintenance of steady internal conditions in living organisms.',
+  },
+];
+
 function App() {
-  const [cards, setCards] = useState([]);
+  const [cards, setCards] = useState(sampleCards);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
 
