@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/flashcards-app/static/css/main.9229b65e.css",
+    "main.js": "/flashcards-app/static/js/main.31422ec9.js",
+    "static/js/453.01764d67.chunk.js": "/flashcards-app/static/js/453.01764d67.chunk.js",
+    "index.html": "/flashcards-app/index.html",
+    "main.9229b65e.css.map": "/flashcards-app/static/css/main.9229b65e.css.map",
+    "main.31422ec9.js.map": "/flashcards-app/static/js/main.31422ec9.js.map",
+    "453.01764d67.chunk.js.map": "/flashcards-app/static/js/453.01764d67.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9229b65e.css",
+    "static/js/main.31422ec9.js"
+  ]
+}
